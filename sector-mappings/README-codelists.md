@@ -20,6 +20,7 @@ Run these commands inside the individual project directory:
 - `make csv`: download and extract the code list into `target/`.
 - `make all`: generate RDF using Docker RPT.
 - `make all ENGINE=tarql`: generate RDF using Docker TARQL.
+- `make snapshot`: build if needed and copy the `.ttl` into `snapshot/`, overwriting any previous copy.
 - `make clean`: remove all downloaded and generated files under `target/`.
 
 The RDF uses the same PROVIDER code IRIs as the mappings, with English labels,

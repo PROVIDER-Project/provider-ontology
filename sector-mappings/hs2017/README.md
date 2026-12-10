@@ -5,7 +5,9 @@ Official source: https://comtradeapi.un.org/files/v1/app/reference/H5.json
 `make` / `make help` lists goals. `make download` caches the source under
 `target/resources/`. `make csv` produces `target/hs2017.csv` (code, label,
 parent). `make all` produces `target/hs2017.ttl` using Docker RPT;
-`make all ENGINE=tarql` uses Docker TARQL. `make clean` / `make distclean`
+`make all ENGINE=tarql` uses Docker TARQL. `make snapshot` builds if needed and
+publishes the Turtle into `snapshot/`, overwriting previous copies.
+`make clean` / `make distclean`
 removes all of `target/`. Requires curl, Python 3, Docker for RDF,
 and GDAL ogr2ogr for CPC Excel extraction. No Python packages are needed.
 

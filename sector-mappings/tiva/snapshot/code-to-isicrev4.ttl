@@ -1,0 +1,1510 @@
+PREFIX isic4r: <https://data.projekt-provider.de/codes/isic-rev-4/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xds: <http://www.w3.org/2001/XMLSchema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX tivao: <https://schema.projekt-provider.de/tiva#>
+
+<https://data.projekt-provider.de/tiva/activity/A01>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "A01";
+        tivao:isicRev4Code  isic4r:01 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:01  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "01" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/A02>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "A02";
+        tivao:isicRev4Code  isic4r:02 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:02  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "02" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/A03>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "A03";
+        tivao:isicRev4Code  isic4r:03 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:03  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "03" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B05>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "B05";
+        tivao:isicRev4Code  isic4r:05 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:05  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "05" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B06>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "B06";
+        tivao:isicRev4Code  isic4r:06 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:06  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "06" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B07>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "B07";
+        tivao:isicRev4Code  isic4r:07 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:07  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "07" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B08>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "B08";
+        tivao:isicRev4Code  isic4r:08 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:08  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "08" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B09>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "B09";
+        tivao:isicRev4Code  isic4r:09 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:09  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "09" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C10T12>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C10T12";
+        tivao:isicRev4Code  isic4r:10 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:10  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "10" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C10T12>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C10T12";
+        tivao:isicRev4Code  isic4r:11 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:11  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "11" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C10T12>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C10T12";
+        tivao:isicRev4Code  isic4r:12 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:12  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "12" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C13T15>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C13T15";
+        tivao:isicRev4Code  isic4r:13 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:13  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "13" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C13T15>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C13T15";
+        tivao:isicRev4Code  isic4r:14 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:14  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "14" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C13T15>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C13T15";
+        tivao:isicRev4Code  isic4r:15 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:15  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "15" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C16>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C16";
+        tivao:isicRev4Code  isic4r:16 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:16  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "16" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C17_18>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C17_18";
+        tivao:isicRev4Code  isic4r:17 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:17  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "17" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C17_18>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C17_18";
+        tivao:isicRev4Code  isic4r:18 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:18  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "18" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C19>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C19";
+        tivao:isicRev4Code  isic4r:19 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:19  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "19" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C20>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C20";
+        tivao:isicRev4Code  isic4r:20 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:20  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "20" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C21>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C21";
+        tivao:isicRev4Code  isic4r:21 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:21  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "21" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C22>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C22";
+        tivao:isicRev4Code  isic4r:22 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:22  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "22" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C23>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C23";
+        tivao:isicRev4Code  isic4r:23 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:23  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "23" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24A>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C24A";
+        tivao:isicRev4Code  isic4r:241 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:241  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "241" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24A>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C24A";
+        tivao:isicRev4Code  isic4r:2431 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:2431  rdf:type  skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "2431" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24B>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C24B";
+        tivao:isicRev4Code  isic4r:242 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:242  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "242" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24B>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C24B";
+        tivao:isicRev4Code  isic4r:2432 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:2432  rdf:type  skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "2432" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C25>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C25";
+        tivao:isicRev4Code  isic4r:25 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:25  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "25" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C26>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C26";
+        tivao:isicRev4Code  isic4r:26 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:26  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "26" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C27>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C27";
+        tivao:isicRev4Code  isic4r:27 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:27  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "27" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C28>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C28";
+        tivao:isicRev4Code  isic4r:28 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:28  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "28" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C29>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C29";
+        tivao:isicRev4Code  isic4r:29 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:29  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "29" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C301>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C301";
+        tivao:isicRev4Code  isic4r:301 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:301  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "301" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C302T309>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C302T309";
+        tivao:isicRev4Code  isic4r:302 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:302  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "302" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C302T309>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C302T309";
+        tivao:isicRev4Code  isic4r:303 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:303  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "303" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C302T309>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C302T309";
+        tivao:isicRev4Code  isic4r:304 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:304  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "304" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C302T309>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C302T309";
+        tivao:isicRev4Code  isic4r:309 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:309  rdf:type   skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "309" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C31T33>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C31T33";
+        tivao:isicRev4Code  isic4r:31 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:31  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "31" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C31T33>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C31T33";
+        tivao:isicRev4Code  isic4r:32 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:32  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "32" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C31T33>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "C31T33";
+        tivao:isicRev4Code  isic4r:33 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:33  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "33" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/D>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "D";
+        tivao:isicRev4Code  isic4r:35 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:35  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "35" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/E>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "E";
+        tivao:isicRev4Code  isic4r:36 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:36  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "36" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/E>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "E";
+        tivao:isicRev4Code  isic4r:37 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:37  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "37" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/E>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "E";
+        tivao:isicRev4Code  isic4r:38 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:38  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "38" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/E>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "E";
+        tivao:isicRev4Code  isic4r:39 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:39  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "39" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/F>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "F";
+        tivao:isicRev4Code  isic4r:41 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:41  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "41" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/F>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "F";
+        tivao:isicRev4Code  isic4r:42 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:42  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "42" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/F>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "F";
+        tivao:isicRev4Code  isic4r:43 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:43  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "43" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/G>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "G";
+        tivao:isicRev4Code  isic4r:45 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:45  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "45" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/G>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "G";
+        tivao:isicRev4Code  isic4r:46 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:46  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "46" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/G>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "G";
+        tivao:isicRev4Code  isic4r:47 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:47  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "47" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H49>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "H49";
+        tivao:isicRev4Code  isic4r:49 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:49  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "49" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H50>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "H50";
+        tivao:isicRev4Code  isic4r:50 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:50  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "50" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H51>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "H51";
+        tivao:isicRev4Code  isic4r:51 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:51  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "51" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H52>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "H52";
+        tivao:isicRev4Code  isic4r:52 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:52  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "52" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H53>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "H53";
+        tivao:isicRev4Code  isic4r:53 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:53  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "53" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/I>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "I";
+        tivao:isicRev4Code  isic4r:55 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:55  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "55" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/I>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "I";
+        tivao:isicRev4Code  isic4r:56 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:56  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "56" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J58T60>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J58T60";
+        tivao:isicRev4Code  isic4r:58 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:58  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "58" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J58T60>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J58T60";
+        tivao:isicRev4Code  isic4r:59 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:59  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "59" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J58T60>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J58T60";
+        tivao:isicRev4Code  isic4r:60 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:60  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "60" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J61>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J61";
+        tivao:isicRev4Code  isic4r:61 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:61  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "61" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J62_63>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J62_63";
+        tivao:isicRev4Code  isic4r:62 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:62  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "62" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J62_63>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "J62_63";
+        tivao:isicRev4Code  isic4r:63 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:63  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "63" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/K>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "K";
+        tivao:isicRev4Code  isic4r:64 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:64  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "64" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/K>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "K";
+        tivao:isicRev4Code  isic4r:65 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:65  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "65" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/K>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "K";
+        tivao:isicRev4Code  isic4r:66 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:66  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "66" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/L>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "L";
+        tivao:isicRev4Code  isic4r:68 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:68  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "68" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:69 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:69  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "69" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:70 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:70  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "70" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:71 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:71  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "71" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:72 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:72  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "72" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:73 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:73  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "73" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:74 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:74  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "74" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "M";
+        tivao:isicRev4Code  isic4r:75 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:75  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "75" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:77 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:77  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "77" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:78 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:78  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "78" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:79 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:79  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "79" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:80 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:80  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "80" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:81 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:81  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "81" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "N";
+        tivao:isicRev4Code  isic4r:82 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:82  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "82" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/O>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "O";
+        tivao:isicRev4Code  isic4r:84 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:84  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "84" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/P>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "P";
+        tivao:isicRev4Code  isic4r:85 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:85  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "85" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/Q>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "Q";
+        tivao:isicRev4Code  isic4r:86 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:86  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "86" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/Q>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "Q";
+        tivao:isicRev4Code  isic4r:87 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:87  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "87" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/Q>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "Q";
+        tivao:isicRev4Code  isic4r:88 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:88  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "88" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/R>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "R";
+        tivao:isicRev4Code  isic4r:90 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:90  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "90" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/R>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "R";
+        tivao:isicRev4Code  isic4r:91 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:91  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "91" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/R>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "R";
+        tivao:isicRev4Code  isic4r:92 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:92  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "92" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/R>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "R";
+        tivao:isicRev4Code  isic4r:93 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:93  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "93" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/S>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "S";
+        tivao:isicRev4Code  isic4r:94 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:94  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "94" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/S>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "S";
+        tivao:isicRev4Code  isic4r:95 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:95  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "95" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/S>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "S";
+        tivao:isicRev4Code  isic4r:96 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:96  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "96" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/T>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "T";
+        tivao:isicRev4Code  isic4r:97 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:97  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "97" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/T>
+        rdf:type            skos:Concept;
+        skos:inScheme       <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation       "T";
+        tivao:isicRev4Code  isic4r:98 .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:98  rdf:type    skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "98" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .

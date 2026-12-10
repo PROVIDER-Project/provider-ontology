@@ -32,8 +32,10 @@ TARGET_DIR := target
 SOURCE := $(TARGET_DIR)/resources/source.csv
 CSV := $(TARGET_DIR)/$(NAME).csv
 TTL := $(TARGET_DIR)/$(NAME).ttl
+SNAPSHOT_DIR := snapshot
+SNAPSHOT := $(SNAPSHOT_DIR)/$(NAME).ttl
 
-.PHONY: all download csv clean distclean help
+.PHONY: all download csv clean distclean help snapshot
 all: $(TTL) ## Download, extract CSV and generate RDF
 download: $(SOURCE) ## Download the official source into target/resources/
 csv: $(CSV) ## Download and extract the mapping CSV into target/
@@ -53,6 +55,11 @@ $(CSV): $(SOURCE) Makefile | $(TARGET_DIR)
 $(TTL): $(CSV) $(NAME).tarql.rq Makefile
 	$(TARQL) /data/$(NAME).tarql.rq /data/$(CSV) $(TARQL_OUTPUT_ARGS) > $@.tmp
 	mv $@.tmp $@
+
+snapshot: $(TTL) ## Build RDF and publish a copy into snapshot/ (overwrites previous copies)
+	@mkdir -p $(SNAPSHOT_DIR)
+	cp $(TTL) $(SNAPSHOT).tmp
+	mv -f $(SNAPSHOT).tmp $(SNAPSHOT)
 
 clean: ## Remove all generated files and downloads under target/
 	rm -rf $(TARGET_DIR)

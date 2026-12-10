@@ -26,6 +26,7 @@ The work is tracked in
 | `industry-aggregate-labels.csv` / `industry-aggregate-labels.tarql.rq` | 30 industry aggregates with English labels (e.g. `GTT` "Total Services (excl. construction)", `JTN`, `INFO`, `_T` = TOTAL). |
 | `Makefile` | Generates the RDF (see below). |
 | `target/` | Generated Turtle output (one `.ttl` per CSV). |
+| `snapshot/` | Published copies of the generated `.ttl` files (`make snapshot`). |
 | `tmp/` | Source PDFs (see above). |
 
 The TIVA codes used here: sections `A`–`T`, 2-digit activity codes such as
@@ -56,6 +57,7 @@ file per CSV into `target/`:
 ```sh
 make              # generate all target/*.ttl with RPT (default engine)
 make ENGINE=tarql # use the original mikulas/tarql image instead
+make snapshot     # build if needed and publish copies into snapshot/
 make clean        # remove generated RDF files
 ```
 

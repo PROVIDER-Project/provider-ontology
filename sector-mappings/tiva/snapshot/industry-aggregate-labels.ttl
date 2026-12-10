@@ -1,0 +1,273 @@
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xds: <http://www.w3.org/2001/XMLSchema#>
+
+<https://data.projekt-provider.de/tiva/activity/A>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "A";
+        skos:prefLabel  "Agriculture, forestry and fishing"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/A01T02>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "A01T02";
+        skos:prefLabel  "Crop and animal production, hunting and related service activities; Forestry and logging"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/B>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "B";
+        skos:prefLabel  "Mining and quarrying"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/B05T06>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "B05T06";
+        skos:prefLabel  "Mining and extraction of energy producing products"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/B07T08>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "B07T08";
+        skos:prefLabel  "Mining and quarrying of non-energy producing products"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C";
+        skos:prefLabel  "Manufacturing"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C16T18>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C16T18";
+        skos:prefLabel  "Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials; manufacture of paper and paper products; printing and reproduction of recorded media"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C19T23>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C19T23";
+        skos:prefLabel  "Manufacture of chemicals and non-metallic mineral products"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C20_21>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C20_21";
+        skos:prefLabel  "Manufacture of chemicals and pharmaceuticals"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C24_25>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C24_25";
+        skos:prefLabel  "Manufacture of basic metals and fabricated metal products, except machinery and equipment"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C24>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C24";
+        skos:prefLabel  "Manufacture of basic metals"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C26_27>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C26_27";
+        skos:prefLabel  "Manufacture of computer, electronic and optical products; manufacture of electrical equipment"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C29_30>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C29_30";
+        skos:prefLabel  "Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/C30>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "C30";
+        skos:prefLabel  "Manufacture of other transport equipment"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/D_E>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "D_E";
+        skos:prefLabel  "Electricity, gas, steam and air conditioning supply; Water supply; sewerage, waste management and remediation activities"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/GTN>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "GTN";
+        skos:prefLabel  "Services of the business economy - sections G to N"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/GTI>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "GTI";
+        skos:prefLabel  "Wholesale and retail trade; repair of motor vehicles and motorcycles; transportation and storage; accommodation and food service activities"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/H>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "H";
+        skos:prefLabel  "Transportation and storage"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/J>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "J";
+        skos:prefLabel  "Information and communication"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/M_N>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "M_N";
+        skos:prefLabel  "Professional, scientific and technical activities; administrative and support service activities"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/OTT>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "OTT";
+        skos:prefLabel  "Public administration, defence, education, human health and social work activities"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/OTQ>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "OTQ";
+        skos:prefLabel  "Public administration and defence; compulsory social security"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/RTT>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "RTT";
+        skos:prefLabel  "Arts, entertainment and recreation; Other service activities; Activities of households as employers"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/R_S>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "R_S";
+        skos:prefLabel  "Arts, entertainment and recreation; Other service activities"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/BTE>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "BTE";
+        skos:prefLabel  "Industry (Mining, Manufactures and Utilities)"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/GTT>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "GTT";
+        skos:prefLabel  "Total Services (excl. construction)"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/JTN>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "JTN";
+        skos:prefLabel  "Information, Finance, Real Estate and other business services"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/FTT>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "FTT";
+        skos:prefLabel  "Total Services (incl. construction)"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/INFO>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "INFO";
+        skos:prefLabel  "Information industries"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+<https://data.projekt-provider.de/tiva/activity/_T>
+        rdf:type        skos:Concept;
+        skos:inScheme   <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation   "_T";
+        skos:prefLabel  "TOTAL"@en .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .

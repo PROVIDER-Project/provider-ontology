@@ -8,6 +8,7 @@ Run `make` or `make help` to list available goals.
 - `make csv`: extract `target/isic4-cpc21.csv` using GDAL ogr2ogr.
 - `make all` or `make all ENGINE=rpt`: generate `target/isic4-cpc21.ttl` with Docker RPT.
 - `make all ENGINE=tarql`: generate RDF with Docker TARQL.
+- `make snapshot`: build if needed and copy the `.ttl` into `snapshot/`, overwriting any previous copy.
 - `make clean` (or `make distclean`): remove the complete `target/` directory.
 
 All downloads, extracted CSVs, temporary files and RDF outputs live under `target/`.

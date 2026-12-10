@@ -21,8 +21,9 @@ CSV_NAMES = \
 
 TARGET_DIR = target
 TTL_FILES = $(addprefix $(TARGET_DIR)/,$(addsuffix .ttl,$(CSV_NAMES)))
+SNAPSHOT_DIR = snapshot
 
-.PHONY: all clean help
+.PHONY: all clean help snapshot
 
 all: $(TTL_FILES) ## Generate all RDF files
 
@@ -33,6 +34,13 @@ $(TARGET_DIR)/%.ttl: %.csv %.tarql.rq | $(TARGET_DIR)
 	$(TARQL) /data/$*.tarql.rq /data/$*.csv $(TARQL_OUTPUT_ARGS) > $@.tmp
 	mv $@.tmp $@
 
+snapshot: $(TTL_FILES) ## Build all RDF and publish copies into snapshot/ (overwrites previous copies)
+	@mkdir -p $(SNAPSHOT_DIR)
+	@for f in $(notdir $^); do \
+	  cp $(TARGET_DIR)/$$f $(SNAPSHOT_DIR)/$$f.tmp; \
+	  mv -f $(SNAPSHOT_DIR)/$$f.tmp $(SNAPSHOT_DIR)/$$f; \
+	done
+
 clean: ## Remove generated RDF files
 	rm -f $(TTL_FILES) $(addsuffix .tmp,$(TTL_FILES))
 	rmdir $(TARGET_DIR) 2>/dev/null || true
@@ -42,4 +50,5 @@ help: ## Show available targets and engines
 		'make              # Generate all RDF with rpt (default)' \
 		'make ENGINE=rpt   # Use aksw/rpt:2.0.0-rc7 sansa tarql' \
 		'make ENGINE=tarql # Use mikulas/tarql with UTF-8 input' \
+		'make snapshot     # Build all RDF and publish copies into snapshot/' \
 		'make clean        # Remove generated RDF files'

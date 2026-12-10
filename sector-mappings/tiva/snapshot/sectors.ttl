@@ -1,0 +1,856 @@
+PREFIX isic4r: <https://data.projekt-provider.de/codes/isic-rev-4/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xds: <http://www.w3.org/2001/XMLSchema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX tivao: <https://schema.projekt-provider.de/tiva#>
+
+<https://data.projekt-provider.de/tiva/activity/A01>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "A01";
+        skos:prefLabel         "Crop and animal production, hunting and related service activities"@en;
+        tivao:isicRev4Section  isic4r:A .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:A  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "A" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/A02>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "A02";
+        skos:prefLabel         "Forestry and logging"@en;
+        tivao:isicRev4Section  isic4r:A .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:A  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "A" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/A03>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "A03";
+        skos:prefLabel         "Fishing and aquaculture"@en;
+        tivao:isicRev4Section  isic4r:A .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:A  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "A" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B05>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "B05";
+        skos:prefLabel         "Mining of coal and lignite"@en;
+        tivao:isicRev4Section  isic4r:B .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:B  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "B" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B06>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "B06";
+        skos:prefLabel         "Extraction of crude petroleum and natural gas"@en;
+        tivao:isicRev4Section  isic4r:B .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:B  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "B" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B07>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "B07";
+        skos:prefLabel         "Mining of metal ores"@en;
+        tivao:isicRev4Section  isic4r:B .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:B  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "B" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B08>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "B08";
+        skos:prefLabel         "Other mining and quarrying"@en;
+        tivao:isicRev4Section  isic4r:B .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:B  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "B" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/B09>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "B09";
+        skos:prefLabel         "Mining support service activities"@en;
+        tivao:isicRev4Section  isic4r:B .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:B  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "B" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C10T12>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C10T12";
+        skos:prefLabel         "Manufacture of food products; beverages and tobacco products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C13T15>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C13T15";
+        skos:prefLabel         "Manufacture of textiles, wearing apparel, leather and related products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C16>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C16";
+        skos:prefLabel         "Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C17_18>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C17_18";
+        skos:prefLabel         "Manufacture of paper and paper products; printing and reproduction of recorded media"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C19>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C19";
+        skos:prefLabel         "Manufacture of coke and refined petroleum products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C20>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C20";
+        skos:prefLabel         "Manufacture of chemicals and chemical products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C21>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C21";
+        skos:prefLabel         "Manufacture of basic pharmaceutical products and pharmaceutical preparations"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C22>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C22";
+        skos:prefLabel         "Manufacture of rubber and plastics products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C23>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C23";
+        skos:prefLabel         "Manufacture of other non-metallic mineral products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24A>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C24A";
+        skos:prefLabel         "Manufacture of basic iron and steel and of ferro-alloys; of tubes, pipes, hollow profiles, related fittings and other products of first processing of steel; casting of iron and steel"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C24B>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C24B";
+        skos:prefLabel         "Manufacture of basic precious and other non-ferrous metals; casting of light metals and other non-ferrous metals"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C25>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C25";
+        skos:prefLabel         "Manufacture of fabricated metal products, except machinery and equipment"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C26>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C26";
+        skos:prefLabel         "Manufacture of computer, electronic and optical products"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C27>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C27";
+        skos:prefLabel         "Manufacture of electrical equipment"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C28>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C28";
+        skos:prefLabel         "Manufacture of machinery and equipment n.e.c."@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C29>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C29";
+        skos:prefLabel         "Manufacture of motor vehicles, trailers and semi-trailers"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C301>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C301";
+        skos:prefLabel         "Building of ships and boats"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C302T309>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C302T309";
+        skos:prefLabel         "Manufacture of Railroad equipment, aircrafts, military fighting vehicles and other transport equipment n.e.c"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/C31T33>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "C31T33";
+        skos:prefLabel         "Manufacture of furniture; jewellery, musical instruments, toys, etc.; repair and installation of machinery and equipment"@en;
+        tivao:isicRev4Section  isic4r:C .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:C  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "C" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/D>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "D";
+        skos:prefLabel         "Electricity, gas, steam and air conditioning supply"@en;
+        tivao:isicRev4Section  isic4r:D .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:D  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "D" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/E>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "E";
+        skos:prefLabel         "Water supply; sewerage, waste management and remediation activities"@en;
+        tivao:isicRev4Section  isic4r:E .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:E  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "E" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/F>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "F";
+        skos:prefLabel         "Construction"@en;
+        tivao:isicRev4Section  isic4r:F .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:F  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "F" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/G>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "G";
+        skos:prefLabel         "Wholesale and retail trade; repair of motor vehicles and motorcycles"@en;
+        tivao:isicRev4Section  isic4r:G .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:G  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "G" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H49>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "H49";
+        skos:prefLabel         "Land transport and transport via pipelines"@en;
+        tivao:isicRev4Section  isic4r:H .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:H  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "H" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H50>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "H50";
+        skos:prefLabel         "Water transport"@en;
+        tivao:isicRev4Section  isic4r:H .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:H  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "H" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H51>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "H51";
+        skos:prefLabel         "Air transport"@en;
+        tivao:isicRev4Section  isic4r:H .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:H  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "H" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H52>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "H52";
+        skos:prefLabel         "Warehousing and support activities for transportation"@en;
+        tivao:isicRev4Section  isic4r:H .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:H  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "H" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/H53>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "H53";
+        skos:prefLabel         "Postal and courier activities"@en;
+        tivao:isicRev4Section  isic4r:H .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:H  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "H" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/I>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "I";
+        skos:prefLabel         "Accommodation and food service activities"@en;
+        tivao:isicRev4Section  isic4r:I .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:I  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "I" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J58T60>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "J58T60";
+        skos:prefLabel         "Publishing, motion picture, video, television programme production; sound recording, programming and broadcasting activities"@en;
+        tivao:isicRev4Section  isic4r:J .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:J  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "J" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J61>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "J61";
+        skos:prefLabel         "Telecommunications"@en;
+        tivao:isicRev4Section  isic4r:J .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:J  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "J" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/J62_63>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "J62_63";
+        skos:prefLabel         "Computer programming, consultancy, and information service activities"@en;
+        tivao:isicRev4Section  isic4r:J .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:J  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "J" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/K>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "K";
+        skos:prefLabel         "Financial and insurance activities"@en;
+        tivao:isicRev4Section  isic4r:K .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:K  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "K" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/L>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "L";
+        skos:prefLabel         "Real estate activities"@en;
+        tivao:isicRev4Section  isic4r:L .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:L  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "L" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/M>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "M";
+        skos:prefLabel         "Professional, scientific and technical activities"@en;
+        tivao:isicRev4Section  isic4r:M .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:M  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "M" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/N>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "N";
+        skos:prefLabel         "Administrative and support services"@en;
+        tivao:isicRev4Section  isic4r:N .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:N  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "N" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/O>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "O";
+        skos:prefLabel         "Public administration and defence; compulsory social security"@en;
+        tivao:isicRev4Section  isic4r:O .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:O  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "O" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/P>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "P";
+        skos:prefLabel         "Education"@en;
+        tivao:isicRev4Section  isic4r:P .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:P  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "P" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/Q>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "Q";
+        skos:prefLabel         "Human health and social work activities"@en;
+        tivao:isicRev4Section  isic4r:Q .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:Q  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "Q" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/R>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "R";
+        skos:prefLabel         "Arts, entertainment and recreation"@en;
+        tivao:isicRev4Section  isic4r:R .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:R  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "R" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/S>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "S";
+        skos:prefLabel         "Other service activities"@en;
+        tivao:isicRev4Section  isic4r:S .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:S  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "S" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
+
+<https://data.projekt-provider.de/tiva/activity/T>
+        rdf:type               skos:Concept;
+        skos:inScheme          <https://data.projekt-provider.de/tiva/scheme/activity>;
+        skos:notation          "T";
+        skos:prefLabel         "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use"@en;
+        tivao:isicRev4Section  isic4r:T .
+
+<https://data.projekt-provider.de/tiva/scheme/activity>
+        rdf:type  skos:ConceptScheme .
+
+isic4r:T  rdf:type     skos:Concept;
+        skos:inScheme  isic4r:scheme;
+        skos:notation  "T" .
+
+isic4r:scheme  rdf:type  skos:ConceptScheme;
+        dct:title  "ISIC Revision 4"@en .
