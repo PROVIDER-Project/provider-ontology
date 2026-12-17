@@ -1,0 +1,21 @@
+# Input: countries.csv
+# Run: tarql countries.tarql.rq countries.csv
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX o-area: <https://data.projekt-provider.de/icio/2026/area/>
+
+CONSTRUCT {
+  ?area
+    a skos:Concept ;
+    skos:inScheme <https://data.projekt-provider.de/icio/2026/scheme/area> ;
+    skos:notation ?codeLit ;
+    skos:prefLabel ?label .
+
+  <https://data.projekt-provider.de/icio/2026/scheme/area> a skos:ConceptScheme .
+}
+WHERE {
+  BIND(STR(?code) AS ?codeLit)
+  BIND(STRLANG(STR(?country), "en") AS ?label)
+  BIND(
+    IRI(CONCAT(STR(o-area:), ENCODE_FOR_URI(?codeLit))) AS ?area
+  )
+}

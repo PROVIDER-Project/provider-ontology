@@ -1,0 +1,21 @@
+# Input: activities.csv
+# Run: tarql activities.tarql.rq activities.csv
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX o-activity: <https://data.projekt-provider.de/icio/2026/activity/>
+
+CONSTRUCT {
+  ?activity
+    a skos:Concept ;
+    skos:inScheme <https://data.projekt-provider.de/icio/2026/scheme/activity> ;
+    skos:notation ?activityCode ;
+    skos:prefLabel ?activityLabel .
+
+  <https://data.projekt-provider.de/icio/2026/scheme/activity> a skos:ConceptScheme .
+}
+WHERE {
+  BIND(STR(?code) AS ?activityCode)
+  BIND(STRLANG(STR(?economic_activity), "en") AS ?activityLabel)
+  BIND(
+    IRI(CONCAT(STR(o-activity:), ENCODE_FOR_URI(?activityCode))) AS ?activity
+  )
+}

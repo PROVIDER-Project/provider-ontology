@@ -1,0 +1,20 @@
+# Input: area-to-country-iso3.extra.csv (derived regional memberships; review-gated)
+# Run: tarql area-to-country-iso3.extra.tarql.rq area-to-country-iso3.extra.csv
+# Only rows whose `review` column is exactly "accepted" are emitted, so this query
+# produces nothing while every candidate row still reads "pending". See README.md.
+PREFIX o: <https://schema.projekt-provider.de/global#>
+PREFIX o-area: <https://data.projekt-provider.de/icio/2026/area/>
+PREFIX o-country: <https://data.projekt-provider.de/country/>
+
+CONSTRUCT {
+  ?area o:hasCountry ?country .
+}
+WHERE {
+  FILTER(STR(?review) = "accepted")
+  BIND(
+    IRI(CONCAT(STR(o-area:), ENCODE_FOR_URI(STR(?code)))) AS ?area
+  )
+  BIND(
+    IRI(CONCAT(STR(o-country:), ENCODE_FOR_URI(STR(?iso3)))) AS ?country
+  )
+}

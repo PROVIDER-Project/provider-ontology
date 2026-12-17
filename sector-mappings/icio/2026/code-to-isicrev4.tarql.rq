@@ -1,0 +1,35 @@
+# Input: code-to-isicrev4.csv
+# Run: tarql code-to-isicrev4.tarql.rq code-to-isicrev4.csv
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX o-activity: <https://data.projekt-provider.de/icio/2026/activity/>
+PREFIX isic4r: <https://data.projekt-provider.de/codes/isic-rev-4/>
+
+CONSTRUCT {
+  ?activity
+    a skos:Concept ;
+    skos:inScheme <https://data.projekt-provider.de/icio/2026/scheme/activity> ;
+    skos:notation ?activityCode ;
+    skos:closeMatch ?isicConcept .
+
+  <https://data.projekt-provider.de/icio/2026/scheme/activity> a skos:ConceptScheme .
+
+  ?isicConcept
+    a skos:Concept ;
+    skos:inScheme isic4r:scheme ;
+    skos:notation ?isicCode .
+
+  isic4r:scheme
+    a skos:ConceptScheme ;
+    dct:title "ISIC Revision 4"@en .
+}
+WHERE {
+  BIND(STR(?code) AS ?activityCode)
+  BIND(STR(?isic_rev4) AS ?isicCode)
+  BIND(
+    IRI(CONCAT(STR(o-activity:), ENCODE_FOR_URI(?activityCode))) AS ?activity
+  )
+  BIND(
+    IRI(CONCAT(STR(isic4r:), ENCODE_FOR_URI(?isicCode))) AS ?isicConcept
+  )
+}
