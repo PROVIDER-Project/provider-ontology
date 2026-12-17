@@ -1,3 +1,12 @@
+.DEFAULT_GOAL := help
+
+help: ## Show available goals and engine options (default)
+	@printf '%s\n' 'Usage: make [goal] [ENGINE=rpt|tarql]' '' 'Goals:'
+	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z_-]+:.*## / {printf "  %-12s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
+	@printf '%s\n' '' 'Engines:' \
+		'  ENGINE=rpt    Docker aksw/rpt:2.0.0-rc7 (default)' \
+		'  ENGINE=tarql  Docker mikulas/tarql with UTF-8 input'
+
 ENGINE ?= rpt
 
 RPT_TARQL = docker run --rm -i -v "$(CURDIR):/data" aksw/rpt:2.0.0-rc7 sansa tarql
@@ -51,12 +60,3 @@ clean: ## Remove generated RDF files
 	rm -f $(TTL_FILES) $(addsuffix .tmp,$(TTL_FILES))
 	rm -f $(TARGET_DIR)/$(EXTRA_NAME).ttl $(TARGET_DIR)/$(EXTRA_NAME).ttl.tmp
 	rmdir $(TARGET_DIR) 2>/dev/null || true
-
-help: ## Show available targets and engines
-	@printf '%s\n' \
-		'make              # Generate all RDF with rpt (default)' \
-		'make ENGINE=rpt   # Use aksw/rpt:2.0.0-rc7 sansa tarql' \
-		'make ENGINE=tarql # Use mikulas/tarql with UTF-8 input' \
-		'make extra        # Build derived area→country edges (review-gated; not part of all)' \
-		'make snapshot     # Build all RDF and publish copies into snapshot/' \
-		'make clean        # Remove generated RDF files'
