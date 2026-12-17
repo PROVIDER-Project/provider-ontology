@@ -1,0 +1,101 @@
+n,code,country
+1,AGO,Angola
+2,ARE,United Arab Emirates
+3,ARG,Argentina
+4,AUS,Australia
+5,AUT,Austria
+6,BEL,Belgium
+7,BGD,Bangladesh
+8,BGR,Bulgaria
+9,BLR,Belarus
+10,BRA,Brazil
+11,BRN,Brunei Darussalam
+12,CAN,Canada
+13,CHE,Switzerland
+14,CHL,Chile
+15,CHN,"China, People's Republic of"
+16,CIV,Côte d'Ivoire
+17,CMR,Cameroon
+18,COD,Democratic Republic of the Congo
+19,COL,Colombia
+20,CRI,Costa Rica
+21,CYP,Cyprus
+22,CZE,Czechia
+23,DEU,Germany
+24,DNK,Denmark
+25,EGY,Egypt
+26,ESP,Spain
+27,EST,Estonia
+28,FIN,Finland
+29,FRA,France
+30,GBR,United Kingdom
+31,GRC,Greece
+32,HKG,"Hong Kong, China"
+33,HRV,Croatia
+34,HUN,Hungary
+35,IDN,Indonesia
+36,IND,India
+37,IRL,Ireland
+38,ISL,Iceland
+39,ISR,Israel
+40,ITA,Italy
+41,JOR,Jordan
+42,JPN,Japan
+43,KAZ,Kazakhstan
+44,KEN,Kenya
+45,KHM,Cambodia
+46,KOR,Korea
+47,LAO,Lao (People's Democratic Republic)
+48,LTU,Lithuania
+49,LUX,Luxembourg
+50,LVA,Latvia
+51,MAR,Morocco
+52,MEX,Mexico
+53,MLT,Malta
+54,MMR,Myanmar
+55,MUS,Mauritius
+56,MYS,Malaysia
+57,NGA,Nigeria
+58,NLD,Netherlands
+59,NOR,Norway
+60,NZL,New Zealand
+61,PAK,Pakistan
+62,PER,Peru
+63,PHL,Philippines
+64,POL,Poland
+65,PRT,Portugal
+66,ROU,Romania
+67,RUS,Russian Federation
+68,SAU,Saudi Arabia
+69,SEN,Senegal
+70,SGP,Singapore
+71,STP,São Tomé and Príncipe
+72,SVK,Slovak Republic
+73,SVN,Slovenia
+74,SWE,Sweden
+75,THA,Thailand
+76,TUN,Tunisia
+77,TUR,Türkiye
+78,TWN,Chinese Taipei
+79,UKR,Ukraine
+80,USA,United States
+81,VNM,Viet Nam
+82,ZAF,South Africa
+83,ZMB,Zambia
+84,A2_X,Northern America unspecified
+85,A7_X,South America unspecified
+86,A9_X,Latin America and the Caribbean unspecified
+87,E_O,Other Europe
+88,F4_X,Northern Africa unspecified
+89,F6_X,Sub-Saharan Africa unspecified
+90,O_O,Other Oceania
+91,S2_X,Eastern Asia unspecified
+92,S3_X,Western Asia unspecified
+93,S4_X,Central Asia unspecified
+94,S7_X,Southern Asia unspecified
+95,S8_X,South-eastern Asia unspecified
+96,ROW,Rest of the World
+97,MX1,Mexico excluding global manufacturing activities
+98,MX2,Mexico global manufacturing activities
+99,CN1,China excluding processing activities
+100,CN2,China processing activities
